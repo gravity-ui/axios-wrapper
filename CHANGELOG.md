@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.2](https://github.com/gravity-ui/axios-wrapper/compare/v1.5.1...v1.5.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* configure trusted publishing ([#44](https://github.com/gravity-ui/axios-wrapper/issues/44)) ([352c87c](https://github.com/gravity-ui/axios-wrapper/commit/352c87cfea94dfc9ec6a38f5f26f7a7f0f528f76))
+
 ## [1.5.1](https://github.com/gravity-ui/axios-wrapper/compare/v1.5.0...v1.5.1) (2024-09-18)
 
 
