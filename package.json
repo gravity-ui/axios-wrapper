@@ -10,7 +10,7 @@
   ],
   "scripts": {
     "test": "npm run test:unit",
-    "test:unit": "exit 0",
+    "test:unit": "npm run build:cjs && node --test test/*.test.js",
     "build": "npm run build:clean && npm run build:esm && npm run build:cjs",
     "build:clean": "rm -rf build",
     "build:esm": "tsc --module esnext --outDir build/esm",
